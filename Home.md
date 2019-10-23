@@ -8,3 +8,10 @@ Interesting links:
 ## Ideas
 
 * convert react rowing blades and associated repos to a mono repo
+
+## Misconceptions
+
+It forces us to release together. Monoliths are bad.
+It lets other teams will change my code without my knowing.
+It creates a big ball of mud. It makes applications hard to understand and maintain.
+It doesn’t scale.
